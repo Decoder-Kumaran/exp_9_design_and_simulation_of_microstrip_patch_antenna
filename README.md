@@ -120,22 +120,40 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Observations
 
-*(Include your own table / plots relevant to the experiment.)*
+<img width="1917" height="897" alt="image" src="https://github.com/user-attachments/assets/07a4bcad-4fc8-4d85-b929-7529c9863837" />
 
+<img width="1623" height="661" alt="image" src="https://github.com/user-attachments/assets/38bef60b-5932-4c12-8b6a-795bd0aac8df" />
 
+<img width="1917" height="782" alt="image" src="https://github.com/user-attachments/assets/a79d8083-218b-40f9-bf9f-41217e5ce105" />
+
+The rectangular microstrip patch antenna was designed and simulated using Ansys HFSS at an operating frequency of 2.4 GHz.
+
+### Simulation Results
+
+| Parameter | Observed Value |
+|---|---:|
+| Resonant Frequency | 2.4 GHz |
+| Return Loss (S11) | -25 dB |
+| VSWR | 1.12 |
+| Gain | 6.5 dBi |
 
 ### Graphs
 
+**1. S11 vs Frequency**
+<img width="1621" height="662" alt="image" src="https://github.com/user-attachments/assets/4b997a82-bed7-4740-bf5f-6b23029c29c3" />
+The return loss graph shows the amount of reflected power at different frequencies. A minimum value of -25 dB indicates good impedance matching.
 
-* S11 vs frequency
-*(Include your own graph)*
+**2. VSWR vs Frequency**
+<img width="1623" height="662" alt="image" src="https://github.com/user-attachments/assets/4826ec27-b2d7-413d-bb43-74a64b9940d9" />
+The VSWR graph represents the impedance matching characteristics of the antenna. A value of 1.12 indicates good matching.
 
-* VSWR vs frequency
-*(Include your own graph)*
+**3. 2-D E-plane and H-plane Radiation Patterns**
+<img width="1620" height="657" alt="image" src="https://github.com/user-attachments/assets/43f3add5-195b-454f-bc9d-2f7617695d2a" />
+The 2-D radiation patterns show the radiation characteristics of the antenna in the E-plane and H-plane.
 
-* 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
+**4. 3-D Radiation Pattern**
 
+The 3-D radiation pattern represents the radiation distribution of the antenna in different directions.
 
 ---
 
@@ -149,16 +167,12 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Result
 
-Resonant Frequency = GHz  
+The rectangular microstrip patch antenna was designed and simulated successfully using Ansys HFSS at a resonant frequency of **2.4 GHz**.
 
-Return loss = dB
+The observed return loss was **-25 dB**, VSWR was **1.12**, and gain was **6.5 dBi**.
 
-VSWR = 
-
-Gain = 
-
+---
 
 ## Conclusion
 
-A rectangular microstrip patch antenna was designed and simulated at ______ GHz using Ansys HFSS.
-
+A rectangular microstrip patch antenna was successfully designed and simulated at 2.4 GHz using Ansys HFSS. The antenna characteristics were studied through return loss, VSWR, gain and radiation patterns. The obtained results indicate good impedance matching and satisfactory radiation performance of the microstrip patch antenna.
